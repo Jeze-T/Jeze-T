@@ -18,3 +18,8 @@
 
 - Reported and reproduced the defect: [Issue #24099](https://github.com/infiniflow/ragflow/issues/24099)
 - Added a bounded parent traversal with English and Chinese regression tests covering acyclic graphs, cycles, and descendants of cycles: [Merged PR #24100](https://github.com/infiniflow/ragflow/pull/24100)
+
+**Compiled structure relation endpoints** — Restored parent-child navigation in the Go Agentic RAG backend by resolving compiler-native relation aliases and persisted endpoint columns while preserving valid entity names.
+
+- Reported and reproduced the defect: [Issue #24102](https://github.com/infiniflow/ragflow/issues/24102)
+- Added regression tests for relation formats, heading hierarchies, and source chunk pointers: [Merged PR #24103](https://github.com/infiniflow/ragflow/pull/24103)
