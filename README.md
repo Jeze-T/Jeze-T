@@ -13,3 +13,8 @@
 
 - Reported and reproduced the defect: [Issue #24051](https://github.com/infiniflow/ragflow/issues/24051)
 - Reused the native tokenizer and added multilingual drill-down and fallback regression tests: [Merged PR #24066](https://github.com/infiniflow/ragflow/pull/24066)
+
+**Cycle-safe structure navigation** — Prevented the Go Agentic RAG backend from hanging when compiled parent relationships form cycles, preserving normal outline indentation and source chunk retrieval.
+
+- Reported and reproduced the defect: [Issue #24099](https://github.com/infiniflow/ragflow/issues/24099)
+- Added a bounded parent traversal with English and Chinese regression tests covering acyclic graphs, cycles, and descendants of cycles: [Merged PR #24100](https://github.com/infiniflow/ragflow/pull/24100)
