@@ -23,3 +23,9 @@
 
 - Reported and reproduced the defect: [Issue #24102](https://github.com/infiniflow/ragflow/issues/24102)
 - Added regression tests for relation formats, heading hierarchies, and source chunk pointers: [Merged PR #24103](https://github.com/infiniflow/ragflow/pull/24103)
+
+**Hard claim evidence validation and citation anchors** — Enforced verified evidence in Tree hard mode, preserved original quote spans, and corrected source attribution for new and historical claims in the Go Agentic RAG backend.
+
+- Reported and reproduced the defect: [Issue #24091](https://github.com/infiniflow/ragflow/issues/24091)
+- Added regression tests for hard/soft validation, multi-source attribution, and scoped source recovery and readback: [Merged PR #24092](https://github.com/infiniflow/ragflow/pull/24092)
+
